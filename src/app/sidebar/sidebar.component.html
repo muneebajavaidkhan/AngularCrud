@@ -1,0 +1,26 @@
+<nav class="sidebar bg-gradient-primary sidebar-dark  text-white" [class.active]="isActive">
+    <div class="sidebar-header text-center py-4">
+      <h4>Dashboard</h4>
+    </div>
+    
+    <ul class="nav flex-column px-3">
+      <li class="nav-item">
+        <a class="nav-link active" routerLink="/">
+          <i class="fas fa-fw fa-tachometer-alt mr-2"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/add-prod">
+          <i class="fas fa-fw fa-chart-area mr-2"></i>
+          <span>Add Product</span>
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/Prodlist">
+          <i class="fas fa-fw fa-users mr-2"></i>
+          <span>Product List</span>
+        </a>
+      </li>
+    </ul>
+  </nav>

@@ -1,0 +1,28 @@
+<p class = "h4 text-center my-3 text-primary">prodlist works!</p>
+<div class = "container">
+    <table class = "table table-bordered table-hover table-striped border-primary shadow-lg">
+        <thead class = "table-primary text-center">
+            <tr>
+                <th>Name</th>
+                <th>Description</th>
+                <th>Price
+
+                </th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor = "let prod of products">
+                <td>{{prod.data.name}}</td>
+                <td>{{prod.data.description}}</td>
+                <td>{{prod.data.price}}</td>
+                <td>
+                    <button class = "btn btn-primary" (click) = "editProd(prod.id)">Edit</button> //1
+                    <button class="btn btn-danger" (click) = "deleteProd(prod.id)">Delete</button>
+                </td>
+
+            </tr>
+        </tbody>
+    </table>
+
+</div>
